@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Next.js and generated output
+.next/
+out/
+dist/
+build/
+coverage/
+tmp/
+.cache/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+*.log
+.turbo/
+.eslintcache
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credentials and private keys
+.npmrc
+!.npmrc.example
+*serviceAccount*.json
+*service-account*.json
+firebase-adminsdk*.json
+credentials*.json
+.runtimeconfig.json
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

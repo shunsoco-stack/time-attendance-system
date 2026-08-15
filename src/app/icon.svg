@@ -1,0 +1,38 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">勤怠管理システム</title>
+  <desc id="description">時計、従業員、確認のチェックマークを一体化したアイコン</desc>
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="#0F5BD8" />
+  <circle
+    cx="256"
+    cy="250"
+    r="156"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="32"
+  />
+  <path
+    d="M256 112v18M394 250h-18M256 388v-18M118 250h18"
+    fill="none"
+    stroke="#0F5BD8"
+    stroke-linecap="round"
+    stroke-width="14"
+  />
+  <circle cx="218" cy="205" r="39" fill="#FFFFFF" />
+  <path
+    d="M144 339c10-52 38-81 74-81s64 29 74 81c2 11-6 21-18 21H162c-12 0-20-10-18-21Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="m277 306 45 45 72-85"
+    fill="none"
+    stroke="#9AF5DF"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="34"
+  />
+</svg>
