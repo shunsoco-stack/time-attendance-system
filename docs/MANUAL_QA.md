@@ -2,17 +2,17 @@
 
 この文書は、自動テストだけでは確認できない実ブラウザの業務フロー、レスポンシブ、アクセシビリティを確認するためのチェックリストです。
 
-2026-08-13時点で `npm run verify`（lint、typecheck、unit test、integration test、production build）は成功済みです。以下の実機・実ブラウザ項目は別の確認記録であり、未チェック項目を自動テストの成功だけでPassへ変更しないでください。
+2026-08-15時点で `npm run verify`（lint、typecheck、unit test、integration test、production build）は成功済みです。以下の実機・実ブラウザ項目は別の確認記録であり、未チェック項目を自動テストの成功だけでPassへ変更しないでください。
 
 ## 実施記録
 
 | 項目 | 記録 |
 | --- | --- |
-| 実施日 | 2026-08-13 |
-| Commit / build | ローカルproduction static export（commit ID未確定） |
-| 公開URLまたはlocalhost | <https://attendance-management-system.kinjo653222.chatgpt.site>（OpenAI Sites公開環境。最終本番QAは未実施） |
+| 実施日 | 2026-08-15 |
+| Commit / build | アプリbuild `8367659ab7a50371a73e884b2b07d2bc7dbbb37f` / OpenAI Sites最終ドキュメント同期版 |
+| 公開URLまたはlocalhost | <https://attendance-management-system.kinjo653222.chatgpt.site>（OpenAI Sites公開環境） |
 | OS | Windows |
-| Chrome / Edge | ブラウザ自動確認で部分Pass（バージョン未記録） |
+| Chrome / Edge | Codex in-app Browserで本番自動確認Pass（Chromiumバージョン未記録） |
 | Safari | Not run |
 | Firefox | Not run |
 | 実施者 | Codex |
@@ -28,6 +28,7 @@
 | production月次フロー | Pass | 勤怠修正申請 → 管理者比較・承認 → 社員月次提出 → 管理者承認 → 締め → 理由付き締め解除を完走 |
 | Desktop | Pass（主要レイアウト） | 1440px設定、`clientWidth = scrollWidth = 1425` |
 | Tablet | Pass（主要レイアウト） | 1024px設定、`clientWidth = scrollWidth = 1009`、main表示、ナビゲーションのアクセシブルネームを確認 |
+| OpenAI Sites本番 | Pass | `/`、`/demo/`、`/og.png`、`/manifest.webmanifest` がHTTP 200。OG/Twitter MetadataとDesktop 1440×900・Tablet 768×1024・Smartphone 375×812を確認。コンソールerror 0件 |
 | Smartphone | Pass（社員Dashboard） | 375 × 812、`clientWidth = scrollWidth = 375`、sidebar非表示、main幅375px、下部navがgrid表示 |
 | Mobile画像 | Pass | `mobile-employee-dashboard.jpg` を原寸確認し、本文、現在時刻、打刻、月次KPI、下部navを確認 |
 
@@ -290,7 +291,7 @@
 - [ ] maskable iconのSafe Area内に主要モチーフが収まる
 - [ ] スクリーンショットが最終buildと一致する
 - [ ] スクリーンショットに個人情報、拡張機能、DevTools、ローカルパスが写らない
-- [ ] 公開URLのOG/Metadataに作品名と正確な説明がある
+- [x] 公開URLのOG/Metadataに作品名と正確な説明がある
 - [x] GitHub URLが本作品のソースを指す（<https://github.com/shunsoco-stack/time-attendance-system>）
 - [ ] ポートフォリオ掲載文に未実装機能がない
 
@@ -319,5 +320,5 @@ Console / Network:
 - [ ] Keyboard / Focus / Form label / Error messageがPass
 - [x] lint / typecheck / unit test / integration test / production buildがPass
 - [x] README、掲載情報、スクリーンショット、ローカルproduction buildの内容が一致する
-- [ ] 公開URLとGitHub URLが検証済み
+- [x] 公開URLとGitHub URLが検証済み
 - [x] 既知の制約が公開情報に明記されている
