@@ -189,8 +189,9 @@ GitHub: <https://github.com/shunsoco-stack/time-attendance-system>
 | Test | Vitest 4 / jsdom | 単体テスト、統合テスト |
 | Persistence | Web Storage API (`localStorage`) | Demo Modeのブラウザ内永続化 |
 | Export | Browser Blob API | 月次CSVのローカルダウンロード |
+| Hosting | Vinext / Vite / OpenAI Sites | 公開用Worker bundleの生成と外部公開 |
 
-`next.config.ts` で `output: "export"` を指定しているため、production buildは静的ファイルを `out/` に生成します。
+通常のproduction buildは `next.config.ts` の `output: "export"` により静的ファイルを `out/` に生成します。OpenAI Sites向けbuildでは `SITES_BUILD=1` を使用し、Vinext / Viteの成果物を `dist/` に生成します。
 
 ## データモデル
 
@@ -347,7 +348,7 @@ Firebase SDKを追加しただけの構成ではなく、今回はFirebase自体
 
 ### 必要環境
 
-- Node.js `20.9.0` 以上
+- Node.js `22.13.0` 以上
 - npm（`package-lock.json` を使用）
 - モダンブラウザ（Chrome、Edge、Safari、Firefoxの現行版を推奨）
 
@@ -420,9 +421,29 @@ npm run verify
 
 `npm run build` が成功すると静的成果物が `out/` に生成されます。
 
+OpenAI Sites向けの互換性確認と公開用buildは次を使用します。
+
+```bash
+npm run check:sites
+npm run build:sites
+```
+
+`npm run build:sites` が成功すると、Sitesへ配置するWorker bundleと静的アセットが `dist/` に生成されます。
+
 ## Deploy
 
-本プロジェクトは静的エクスポートのため、`out/` を静的ホスティングへ配置できます。
+公開版はOpenAI Sitesへデプロイしています。公開URLは <https://attendance-management-system.kinjo653222.chatgpt.site> です。
+
+Sites向けの事前確認とbuildは次のとおりです。
+
+```bash
+npm ci
+npm run verify
+npm run check:sites
+npm run build:sites
+```
+
+通常の静的エクスポートも維持しているため、`out/` を別の静的ホスティングへ配置することもできます。
 
 ```bash
 npm ci
@@ -439,7 +460,7 @@ npm run verify
 - CSVをブラウザからダウンロードできる
 - 想定するサブパス配信の場合は、公開前にNext.jsの `basePath` / asset pathを別途設計する
 
-現時点の公開URLは未設定です。Firebase Hostingへの実環境接続も行っていません。
+Firebase Hostingへの実環境接続は行っていません。公開版はOpenAI Sitesを使用しています。
 
 ## デザインとAccessibility
 
@@ -515,7 +536,7 @@ SVGを使用し、小サイズ、favicon、PWA manifest、ポートフォリオ�
 - デモの勤務パターンと修正入力は日本時間（UTC+09:00）を主用途としています。多地域運用のUI、夏時間、タイムゾーン変更は未対応です。
 - 勤怠・申請への証憑添付、通知メール、給与・人事システム連携、API、インポート機能はありません。
 - 現在の自動テストはドメインと統合フローが中心で、実ブラウザE2Eや視覚回帰テストは含みません。
-- 公開URLは未設定です。GitHubリポジトリは <https://github.com/shunsoco-stack/time-attendance-system> です。
+- 公開版はOpenAI Sites（<https://attendance-management-system.kinjo653222.chatgpt.site>）で配信しています。GitHubリポジトリは <https://github.com/shunsoco-stack/time-attendance-system> です。
 
 ## 関連資料
 

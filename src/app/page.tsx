@@ -25,14 +25,14 @@ export default function HomePage() {
     <main id="main-content" className="landing">
       <header className="landing-header">
         <div className="landing-header__inner">
-          <Link href="/" className="brand-link" aria-label="勤怠管理システム トップ">
+          <Link href="/" prefetch={false} className="brand-link" aria-label="勤怠管理システム トップ">
             <Image src="/brand/attendance-icon.svg" alt="" width={38} height={38} priority />
             <span>勤怠管理システム</span>
           </Link>
           <nav className="landing-nav" aria-label="メインナビゲーション">
             <a href="#features">機能</a>
             <a href="#security">設計</a>
-            <Link className="button button--primary button--small" href="/demo">
+            <Link className="button button--primary button--small" href="/demo" prefetch={false}>
               デモを体験 <ArrowRight aria-hidden="true" size={16} />
             </Link>
           </nav>
@@ -49,7 +49,7 @@ export default function HomePage() {
             従業員と管理者の仕事が一つにつながる、企業向け業務システムです。
           </p>
           <div className="hero-actions">
-            <Link className="button button--primary button--large" href="/demo">
+            <Link className="button button--primary button--large" href="/demo" prefetch={false}>
               登録なしでデモを開始 <ArrowRight aria-hidden="true" size={18} />
             </Link>
             <a className="button button--secondary button--large" href="#features">できることを見る</a>
@@ -137,7 +137,7 @@ export default function HomePage() {
         <Image src="/brand/attendance-icon.svg" alt="" width={64} height={64} />
         <h2>勤怠業務を、最初から最後まで。</h2>
         <p>サンプルデータ入り。アカウント登録なしですぐに操作できます。</p>
-        <Link className="button button--primary button--large" href="/demo">
+        <Link className="button button--primary button--large" href="/demo" prefetch={false}>
           デモを体験する <ArrowRight aria-hidden="true" size={18} />
         </Link>
       </section>

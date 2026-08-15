@@ -10,7 +10,7 @@
 | --- | --- |
 | 実施日 | 2026-08-13 |
 | Commit / build | ローカルproduction static export（commit ID未確定） |
-| 公開URLまたはlocalhost | localhost（公開URLは未設定） |
+| 公開URLまたはlocalhost | <https://attendance-management-system.kinjo653222.chatgpt.site>（OpenAI Sites公開環境。最終本番QAは未実施） |
 | OS | Windows |
 | Chrome / Edge | ブラウザ自動確認で部分Pass（バージョン未記録） |
 | Safari | Not run |

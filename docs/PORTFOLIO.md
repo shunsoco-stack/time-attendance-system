@@ -8,7 +8,7 @@
 | カテゴリ | 業務システム |
 | サブカテゴリ | 勤怠・人事 |
 | 形式 | レスポンシブWebアプリ / フロントエンドDemo Mode |
-| 公開URL | 未設定 |
+| 公開URL | <https://attendance-management-system.kinjo653222.chatgpt.site> |
 | GitHub URL | <https://github.com/shunsoco-stack/time-attendance-system> |
 
 ## 一覧カード向け説明
@@ -76,6 +76,7 @@
 - Vitest / jsdom
 - Web Storage API (`localStorage`)
 - Browser Blob APIによるCSV出力
+- Vinext / Vite / OpenAI Sitesによる公開用buildとホスティング
 
 ## 技術・設計の見どころ
 

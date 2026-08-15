@@ -8,7 +8,7 @@ export default function NotFound() {
       <p className="eyebrow">404</p>
       <h1>ページが見つかりません</h1>
       <p>URLをご確認いただくか、トップページへ戻ってください。</p>
-      <Link href="/" className="button button--primary">トップへ戻る</Link>
+      <Link href="/" prefetch={false} className="button button--primary">トップへ戻る</Link>
     </main>
   );
 }

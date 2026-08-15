@@ -92,7 +92,7 @@ function Sidebar({
   const department = state.departments.find((item) => item.id === activeUser.departmentId);
   return (
     <aside className="app-sidebar demo-sidebar" aria-label="アプリナビゲーション">
-      <Link href="/" className="sidebar-brand" aria-label="勤怠管理システム トップへ戻る">
+      <Link href="/" prefetch={false} className="sidebar-brand" aria-label="勤怠管理システム トップへ戻る">
         <Image src="/brand/attendance-icon.svg" alt="" width={40} height={40} />
         <span><strong>勤怠管理システム</strong><small>Demo workspace</small></span>
       </Link>
@@ -195,7 +195,7 @@ function DemoTopbar({ view }: { view: ViewId }) {
         {menuOpen ? (
           <div id="profile-menu" className="profile-menu" role="menu">
             <button ref={firstMenuItemRef} type="button" role="menuitem" onClick={handleReset}><RefreshCw aria-hidden="true" />デモを初期化</button>
-            <Link href="/" role="menuitem"><X aria-hidden="true" />デモを終了</Link>
+            <Link href="/" prefetch={false} role="menuitem"><X aria-hidden="true" />デモを終了</Link>
           </div>
         ) : null}
       </div>

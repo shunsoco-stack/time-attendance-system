@@ -15,8 +15,8 @@
 - 作品名: `勤怠管理システム`
 - カテゴリ: `業務システム`
 - サブカテゴリ: `勤怠・人事`
-- 公開URL: `{{PUBLIC_URL}}`
-- GitHub URL: `{{GITHUB_URL}}`
+- 公開URL: `https://attendance-management-system.kinjo653222.chatgpt.site`
+- GitHub URL: `https://github.com/shunsoco-stack/time-attendance-system`
 - 専用アイコン: `{{ATTENDANCE_PROJECT_DIR}}/public/brand/attendance-icon.svg`
 - README: `{{ATTENDANCE_PROJECT_DIR}}/README.md`
 - 掲載情報: `{{ATTENDANCE_PROJECT_DIR}}/docs/PORTFOLIO.md`
@@ -53,8 +53,8 @@
 2. `package.json`、`next.config.ts`、`src/domain/**`、`src/lib/attendance-context.tsx`、社員・管理者画面を確認する。
 3. 専用アイコンSVGを開き、Clock + Employee + Checkの実画像であることを確認する。
 4. すべての候補スクリーンショットを開き、ファイル名と画面内容を対応付ける。
-5. `{{PUBLIC_URL}}` で `/` と `/demo/` を確認し、DesktopとMobileで主要画面を操作する。
-6. `{{GITHUB_URL}}` が作品専用リポジトリまたは正しいサブディレクトリを示すことを確認する。
+5. `https://attendance-management-system.kinjo653222.chatgpt.site` で `/` と `/demo/` を確認し、DesktopとMobileで主要画面を操作する。
+6. `https://github.com/shunsoco-stack/time-attendance-system` が作品専用リポジトリまたは正しいサブディレクトリを示すことを確認する。
 7. 可能なら作品側で `npm run verify` を実行し、結果を記録する。失敗を隠さず、掲載作業と無関係な失敗なら注記する。
 8. 監査結果から「実装済み / 一部実装 / 未実装」の一覧を作り、掲載文は「実装済み」だけを基準にする。
 
@@ -123,8 +123,8 @@
 
 - [ ] `{{ATTENDANCE_PROJECT_DIR}}` を実際の絶対パスへ置換した
 - [ ] `{{PORTFOLIO_PROJECT_DIR}}` を実際の絶対パスへ置換した
-- [ ] `{{PUBLIC_URL}}` を検証済みURLへ置換した
-- [ ] `{{GITHUB_URL}}` を本作品の検証済みURLへ置換した
+- [x] 公開URLを `https://attendance-management-system.kinjo653222.chatgpt.site` へ置換した
+- [x] GitHub URLを `https://github.com/shunsoco-stack/time-attendance-system` へ置換した
 - [ ] 掲載するスクリーンショットのプレースホルダを実在パスへ置換した
 - [ ] 不要な未撮影スクリーンショット行を削除した
 - [ ] 公開前にプレースホルダ検索を行う準備ができた
