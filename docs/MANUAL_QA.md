@@ -291,7 +291,7 @@
 - [ ] スクリーンショットが最終buildと一致する
 - [ ] スクリーンショットに個人情報、拡張機能、DevTools、ローカルパスが写らない
 - [ ] 公開URLのOG/Metadataに作品名と正確な説明がある
-- [ ] GitHub URLが本作品のソースを指す
+- [x] GitHub URLが本作品のソースを指す（<https://github.com/shunsoco-stack/time-attendance-system>）
 - [ ] ポートフォリオ掲載文に未実装機能がない
 
 ## 不具合記録テンプレート

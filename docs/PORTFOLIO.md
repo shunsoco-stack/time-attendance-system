@@ -9,7 +9,7 @@
 | サブカテゴリ | 勤怠・人事 |
 | 形式 | レスポンシブWebアプリ / フロントエンドDemo Mode |
 | 公開URL | 未設定 |
-| GitHub URL | 未設定（現在のワークスペースのremoteは本作品専用ではないため掲載不可） |
+| GitHub URL | <https://github.com/shunsoco-stack/time-attendance-system> |
 
 ## 一覧カード向け説明
 
